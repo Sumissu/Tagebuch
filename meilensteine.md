@@ -22,6 +22,8 @@
 | Erste Selbstregulation (sucht aktiv Trost) | 25.07.2026 | 2 J, 3 M | 💛 Kommt bei Überforderung von selbst zum Trösten, statt nur zu eskalieren |
 | Erste Flugreise (Griechenland) | 24.08.2026 | 2 J, 4 M | ✈️ Erster Flug – Urlaub in Griechenland |
 | Erste „Frage" | 20.09.2026 | 2 J, 4 M | ✈️ „Ist das ein Flugzeug?" – als eines über sie hinwegflog |
+| Erstes „Ich hab dich lieb" | 05.12.2026 | 2 J, 7 M | 💛 Ganz von sich aus, auf der Matratze liegend |
+| Benennt eigene Gefühle | ab 05.12.2026 | 2 J, 7 M | 🌱 „Das war so ein Gefühl!" – setzt Gefühlswörter passend zur Situation ein |
 
 ## Sprache, Lernen & Kognition
 
